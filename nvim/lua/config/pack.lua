@@ -20,6 +20,8 @@ vim.pack.add({
     gh("MeanderingProgrammer/render-markdown.nvim"),
 
     gh("lervag/vimtex"),
+
+    gh("stevarc/oil.nvim")
 })
 
 require("plugins.conform")
@@ -30,3 +32,4 @@ require("plugins.mini")
 require("plugins.treesitter")
 require("plugins.zk")
 require("plugins.vimtex")
+require("plugins.oil")
