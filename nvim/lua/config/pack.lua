@@ -21,7 +21,7 @@ vim.pack.add({
 
     gh("lervag/vimtex"),
 
-    gh("stevarc/oil.nvim")
+    gh("stevearc/oil.nvim")
 })
 
 require("plugins.conform")
